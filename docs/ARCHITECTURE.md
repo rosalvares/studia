@@ -1,0 +1,2 @@
+# Architecture
+Feature-oriented transitional refactor. Academic UI still uses mutable maps and local widget state. Riverpod injects the repository; GoRouter hosts the root shell; nested screens use Navigator. SQLite stores subjects and linked records transactionally. Settings remain in SharedPreferences. ARB files define UI localization. MaterialExtractor isolates document parsing. Next: typed entities, repository interfaces, async state, stable IDs, normalized fields, migration tests and error handling.

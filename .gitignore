@@ -1,0 +1,142 @@
+
+# ==========================================
+# STUDIA - Git Ignore
+# ==========================================
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.tmp
+*.log
+*.bak
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/Flutter/ephemeral/
+.fvm/flutter_sdk
+
+# Testing and coverage
+coverage/
+test-results/
+test_reports/
+
+# Android / Gradle
+.gradle/
+**/android/.gradle/
+**/android/.kotlin/
+**/android/local.properties
+**/android/captures/
+**/android/**/build/
+**/android/**/.cxx/
+**/android/**/.externalNativeBuild/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# Android signing and credentials
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# iOS / macOS
+**/Pods/
+**/.symlinks/
+**/DerivedData/
+**/xcuserdata/
+*.xcuserstate
+**/Flutter/Generated.xcconfig
+**/Flutter/flutter_export_environment.sh
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+secrets.json
+credentials.json
+*service-account*.json
+*serviceAccount*.json
+secrets/
+lib/core/config/secrets.dart
+
+# Firebase configuration (private by choice)
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+.firebase/
+
+# Generated localization files
+lib/l10n/app_localizations*.dart
+
+# Python / Future AI backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.pytype/
+.ipynb_checkpoints/
+
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local academic materials and user data
+uploads/
+user_data/
+local_data/
+private_materials/
+backups/
+
+# AI local models and vector databases
+models/local/
+vector_store/
+chroma_db/
+*.gguf
+*.safetensors
+
+# Application packages
+*.apk
+*.aab
+*.ipa
+
+# Debug symbols
+*.symbols
+*.dSYM/
+*.dSYM.zip
+app.*.map.json
